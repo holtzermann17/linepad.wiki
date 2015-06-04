@@ -1,0 +1,1 @@
+Do you have instructions on configuring a top-of-trunk etherpad-lite and Emacs 23+ on Win32 to work with your current linepad setup?
